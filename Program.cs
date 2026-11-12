@@ -1,7 +1,4 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Threading.Tasks;
 using System.Windows.Forms;
 
 namespace Diseño
@@ -16,6 +13,8 @@ namespace Diseño
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
+            // Cargamos el token desde config.json antes de abrir cualquier ventana
+            API.AppConfig.Cargar();
             Application.Run(new FormInicio());
         }
     }

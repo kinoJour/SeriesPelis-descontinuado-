@@ -38,3 +38,5 @@ appsettings.json
 **/secrets.json
 **/config.local.json
 *.env
+
+config.json
