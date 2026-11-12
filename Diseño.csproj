@@ -1,0 +1,279 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="packages\SourceGear.sqlite3.3.53.4\build\net471\SourceGear.sqlite3.props" Condition="Exists('packages\SourceGear.sqlite3.3.53.4\build\net471\SourceGear.sqlite3.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{A7783151-67F4-49A9-9533-16EB241EFFE8}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Diseño</RootNamespace>
+    <AssemblyName>Diseño</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.SQLite, Version=2.0.4.0, Culture=neutral, PublicKeyToken=db937bc2d44ff139, processorArchitecture=MSIL">
+      <HintPath>packages\System.Data.SQLite.2.0.4\lib\net471\System.Data.SQLite.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="FormInicio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormInicio.Designer.cs">
+      <DependentUpon>FormInicio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormDetalle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDetalle.Designer.cs">
+      <DependentUpon>FormDetalle.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PanelFondo.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PanelSuave.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="ServicioImagenes.cs" />
+    <Compile Include="UC_AgregarContenido.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_AgregarContenido.Designer.cs">
+      <DependentUpon>UC_AgregarContenido.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_Configuracion.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_Configuracion.Designer.cs">
+      <DependentUpon>UC_Configuracion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_Inicio.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_Inicio.Designer.cs">
+      <DependentUpon>UC_Inicio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_CardContenido.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_CardContenido.Designer.cs">
+      <DependentUpon>UC_CardContenido.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="FormInicio.resx">
+      <DependentUpon>FormInicio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDetalle.resx">
+      <DependentUpon>FormDetalle.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_AgregarContenido.resx">
+      <DependentUpon>UC_AgregarContenido.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_CardContenido.resx">
+      <DependentUpon>UC_CardContenido.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_Configuracion.resx">
+      <DependentUpon>UC_Configuracion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_Inicio.resx">
+      <DependentUpon>UC_Inicio.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\API\API.csproj">
+      <Project>{3cc97351-53b4-4231-80fe-c4bd7409d43c}</Project>
+      <Name>API</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Datos\Datos.csproj">
+      <Project>{c1cf4b7d-fb5c-4c9b-8334-fd05985a34f1}</Project>
+      <Name>Datos</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Entidades\Entidades.csproj">
+      <Project>{78faddc6-10c7-4344-bc38-129e9f4892fd}</Project>
+      <Name>Entidades</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <None Include="Resources\circle-x_negro.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\save_negro.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\circle-plus_negro.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search_negro.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\settings_negro.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sun-moon_negro.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\circle-check-big_negro.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\file-down_negro.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\file-up_negro.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\brush-cleaning_negro.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\circle-play_blanco.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\save_blanco.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\circle-plus_blanco.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\play_blanco.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\square-pen_blanco.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\circle-x_blanco.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\trash_blanco.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\settings_blanco.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\circle-check-big_blanco.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\file-up_blanco.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\file-down_blanco.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\brush-cleaning_blanco.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search_blanco.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sun-moon_blanco.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>Este proyecto hace referencia a los paquetes NuGet que faltan en este equipo. Use la restauración de paquetes NuGet para descargarlos. Para obtener más información, consulte http://go.microsoft.com/fwlink/?LinkID=322105. El archivo que falta es {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('packages\SourceGear.sqlite3.3.53.4\build\net471\SourceGear.sqlite3.props')" Text="$([System.String]::Format('$(ErrorText)', 'packages\SourceGear.sqlite3.3.53.4\build\net471\SourceGear.sqlite3.props'))" />
+    <Error Condition="!Exists('packages\SourceGear.sqlite3.3.53.4\build\net471\SourceGear.sqlite3.targets')" Text="$([System.String]::Format('$(ErrorText)', 'packages\SourceGear.sqlite3.3.53.4\build\net471\SourceGear.sqlite3.targets'))" />
+  </Target>
+  <Import Project="packages\SourceGear.sqlite3.3.53.4\build\net471\SourceGear.sqlite3.targets" Condition="Exists('packages\SourceGear.sqlite3.3.53.4\build\net471\SourceGear.sqlite3.targets')" />
+</Project>
