@@ -181,9 +181,6 @@
     </Compile>
   </ItemGroup>
   <ItemGroup>
-    <None Include="App.config" />
-  </ItemGroup>
-  <ItemGroup>
     <ProjectReference Include="API\API.csproj">
       <Project>{3cc97351-53b4-4231-80fe-c4bd7409d43c}</Project>
       <Name>API</Name>
@@ -191,6 +188,10 @@
     <ProjectReference Include="Datos\Datos.csproj">
       <Project>{c1cf4b7d-fb5c-4c9b-8334-fd05985a34f1}</Project>
       <Name>Datos</Name>
+    </ProjectReference>
+    <ProjectReference Include="Entidades\Entidades.csproj">
+      <Project>{78faddc6-10c7-4344-bc38-129e9f4892fd}</Project>
+      <Name>Entidades</Name>
     </ProjectReference>
   </ItemGroup>
   <ItemGroup>
@@ -271,7 +272,8 @@
       <ErrorText>Este proyecto hace referencia a los paquetes NuGet que faltan en este equipo. Use la restauración de paquetes NuGet para descargarlos. Para obtener más información, consulte http://go.microsoft.com/fwlink/?LinkID=322105. El archivo que falta es {0}.</ErrorText>
     </PropertyGroup>
     <Error Condition="!Exists('packages\SourceGear.sqlite3.3.53.4\build\net471\SourceGear.sqlite3.props')" Text="$([System.String]::Format('$(ErrorText)', 'packages\SourceGear.sqlite3.3.53.4\build\net471\SourceGear.sqlite3.props'))" />
-    <Error Condition="!Exists('packages\SourceGear.sqlite3.3.53.4\build\net471\SourceGear.sqlite3.targets')" Text="$([System.String]::Format('$(ErrorText)', 'packages\SourceGear.sqlite3.3.53.4\build\net471\SourceGear.sqlite3.targets'))" />
+	  <Error Condition="!Exists('packages\SourceGear.sqlite3.3.53.4\build\net471\SourceGear.sqlite3.targets')" Text="$([System.String]::Format('$(ErrorText)', 'packages\SourceGear.sqlite3.3.53.4\build\net471\SourceGear.sqlite3.targets'))" />
+
   </Target>
   <Import Project="packages\SourceGear.sqlite3.3.53.4\build\net471\SourceGear.sqlite3.targets" Condition="Exists('packages\SourceGear.sqlite3.3.53.4\build\net471\SourceGear.sqlite3.targets')" />
 </Project>

@@ -248,11 +248,6 @@ namespace Diseño
             // AsignarIconoDinamico(btnLimpiarCache, "ico_escoba");
         }
 
-        private void P_Principal_Paint(object sender, PaintEventArgs e)
-        {
-
-        }
-
         public void AsignarIconoDinamico(Button boton, string nombreIconoBase)
         {
             bool oscuro = Properties.Settings.Default.ModoOscuro;

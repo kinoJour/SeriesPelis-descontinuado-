@@ -66,7 +66,7 @@ namespace Diseño
             this.btnAgregar.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
             this.btnAgregar.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnAgregar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnAgregar.Font = new System.Drawing.Font("Rubik", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnAgregar.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnAgregar.ForeColor = System.Drawing.Color.Coral;
             this.btnAgregar.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnAgregar.Location = new System.Drawing.Point(1689, 28);
@@ -116,7 +116,7 @@ namespace Diseño
             this.btnFiltro.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
             this.btnFiltro.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnFiltro.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnFiltro.Font = new System.Drawing.Font("Rubik", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnFiltro.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnFiltro.ForeColor = System.Drawing.Color.LightSlateGray;
             this.btnFiltro.Location = new System.Drawing.Point(49, 647);
             this.btnFiltro.Name = "btnFiltro";
@@ -182,7 +182,7 @@ namespace Diseño
             this.btnSeries.BackColor = System.Drawing.Color.Transparent;
             this.btnSeries.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnSeries.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnSeries.Font = new System.Drawing.Font("Rubik", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnSeries.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnSeries.ForeColor = System.Drawing.Color.Coral;
             this.btnSeries.Location = new System.Drawing.Point(39, 190);
             this.btnSeries.Name = "btnSeries";
@@ -195,7 +195,7 @@ namespace Diseño
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Font = new System.Drawing.Font("Rubik", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label2.ForeColor = System.Drawing.SystemColors.Control;
             this.label2.Location = new System.Drawing.Point(125, 961);
             this.label2.Name = "label2";
@@ -208,7 +208,7 @@ namespace Diseño
             this.btnPeliculas.BackColor = System.Drawing.Color.Transparent;
             this.btnPeliculas.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnPeliculas.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnPeliculas.Font = new System.Drawing.Font("Rubik", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnPeliculas.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnPeliculas.ForeColor = System.Drawing.Color.Coral;
             this.btnPeliculas.Location = new System.Drawing.Point(39, 101);
             this.btnPeliculas.Name = "btnPeliculas";
@@ -224,7 +224,7 @@ namespace Diseño
             this.btnConfiguracion.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
             this.btnConfiguracion.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnConfiguracion.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnConfiguracion.Font = new System.Drawing.Font("Rubik", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnConfiguracion.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnConfiguracion.ForeColor = System.Drawing.Color.Coral;
             this.btnConfiguracion.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.btnConfiguracion.Location = new System.Drawing.Point(14, 851);
@@ -242,7 +242,7 @@ namespace Diseño
             this.btnTodo.BackColor = System.Drawing.Color.Transparent;
             this.btnTodo.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnTodo.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnTodo.Font = new System.Drawing.Font("Rubik", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnTodo.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnTodo.ForeColor = System.Drawing.Color.Coral;
             this.btnTodo.Location = new System.Drawing.Point(39, 281);
             this.btnTodo.Name = "btnTodo";
@@ -259,16 +259,15 @@ namespace Diseño
             this.P_Principal.Name = "P_Principal";
             this.P_Principal.Size = new System.Drawing.Size(1603, 865);
             this.P_Principal.TabIndex = 0;
-            this.P_Principal.Paint += new System.Windows.Forms.PaintEventHandler(this.P_Principal_Paint);
             // 
             // txtBuscar
             // 
             this.txtBuscar.BackColor = System.Drawing.Color.Black;
-            this.txtBuscar.Font = new System.Drawing.Font("Rubik", 15.75F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtBuscar.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtBuscar.ForeColor = System.Drawing.Color.Transparent;
             this.txtBuscar.Location = new System.Drawing.Point(318, 52);
             this.txtBuscar.Name = "txtBuscar";
-            this.txtBuscar.Size = new System.Drawing.Size(779, 32);
+            this.txtBuscar.Size = new System.Drawing.Size(779, 31);
             this.txtBuscar.TabIndex = 0;
             this.txtBuscar.TabStop = false;
             this.txtBuscar.TextChanged += new System.EventHandler(this.TxtBuscar_TextChanged);
