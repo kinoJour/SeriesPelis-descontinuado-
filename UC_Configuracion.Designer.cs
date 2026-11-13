@@ -45,8 +45,7 @@ namespace Diseño
             this.btnImportarBD = new System.Windows.Forms.Button();
             this.btnExportarBD = new System.Windows.Forms.Button();
             this.groupBox2 = new System.Windows.Forms.GroupBox();
-            this.lblTema = new System.Windows.Forms.Label();
-            this.chkModoOscuro = new System.Windows.Forms.CheckBox();
+            this.btnCambiarTema = new System.Windows.Forms.Button();
             this.label10 = new System.Windows.Forms.Label();
             this.label7 = new System.Windows.Forms.Label();
             this.groupBox1.SuspendLayout();
@@ -68,9 +67,9 @@ namespace Diseño
             this.btnLimpiarCache.BackColor = System.Drawing.Color.Transparent;
             this.btnLimpiarCache.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnLimpiarCache.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnLimpiarCache.Font = new System.Drawing.Font("Rubik", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnLimpiarCache.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnLimpiarCache.ForeColor = System.Drawing.Color.Coral;
-            this.btnLimpiarCache.Location = new System.Drawing.Point(694, 152);
+            this.btnLimpiarCache.Location = new System.Drawing.Point(680, 152);
             this.btnLimpiarCache.Name = "btnLimpiarCache";
             this.btnLimpiarCache.Size = new System.Drawing.Size(169, 59);
             this.btnLimpiarCache.TabIndex = 2;
@@ -141,7 +140,7 @@ namespace Diseño
             this.label5.Cursor = System.Windows.Forms.Cursors.Default;
             this.label5.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label5.ForeColor = System.Drawing.SystemColors.Control;
-            this.label5.Location = new System.Drawing.Point(664, 115);
+            this.label5.Location = new System.Drawing.Point(654, 115);
             this.label5.Name = "label5";
             this.label5.Size = new System.Drawing.Size(151, 21);
             this.label5.TabIndex = 9;
@@ -167,7 +166,7 @@ namespace Diseño
             this.lblEstadoCache.Cursor = System.Windows.Forms.Cursors.Default;
             this.lblEstadoCache.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblEstadoCache.ForeColor = System.Drawing.SystemColors.Control;
-            this.lblEstadoCache.Location = new System.Drawing.Point(811, 115);
+            this.lblEstadoCache.Location = new System.Drawing.Point(800, 115);
             this.lblEstadoCache.Name = "lblEstadoCache";
             this.lblEstadoCache.Size = new System.Drawing.Size(69, 21);
             this.lblEstadoCache.TabIndex = 7;
@@ -230,7 +229,7 @@ namespace Diseño
             this.btnImportarBD.BackColor = System.Drawing.Color.Transparent;
             this.btnImportarBD.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnImportarBD.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnImportarBD.Font = new System.Drawing.Font("Rubik", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnImportarBD.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnImportarBD.ForeColor = System.Drawing.Color.Coral;
             this.btnImportarBD.Location = new System.Drawing.Point(787, 156);
             this.btnImportarBD.Name = "btnImportarBD";
@@ -247,7 +246,7 @@ namespace Diseño
             this.btnExportarBD.BackColor = System.Drawing.Color.Transparent;
             this.btnExportarBD.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnExportarBD.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnExportarBD.Font = new System.Drawing.Font("Rubik", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnExportarBD.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnExportarBD.ForeColor = System.Drawing.Color.Coral;
             this.btnExportarBD.Location = new System.Drawing.Point(559, 156);
             this.btnExportarBD.Name = "btnExportarBD";
@@ -261,8 +260,7 @@ namespace Diseño
             // 
             // groupBox2
             // 
-            this.groupBox2.Controls.Add(this.lblTema);
-            this.groupBox2.Controls.Add(this.chkModoOscuro);
+            this.groupBox2.Controls.Add(this.btnCambiarTema);
             this.groupBox2.Controls.Add(this.label10);
             this.groupBox2.Controls.Add(this.label7);
             this.groupBox2.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -270,36 +268,23 @@ namespace Diseño
             this.groupBox2.ForeColor = System.Drawing.SystemColors.Control;
             this.groupBox2.Location = new System.Drawing.Point(18, 569);
             this.groupBox2.Name = "groupBox2";
-            this.groupBox2.Size = new System.Drawing.Size(1560, 210);
+            this.groupBox2.Size = new System.Drawing.Size(1560, 225);
             this.groupBox2.TabIndex = 9;
             this.groupBox2.TabStop = false;
             // 
-            // lblTema
+            // btnCambiarTema
             // 
-            this.lblTema.BackColor = System.Drawing.Color.Transparent;
-            this.lblTema.Cursor = System.Windows.Forms.Cursors.Default;
-            this.lblTema.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.lblTema.Font = new System.Drawing.Font("Segoe UI", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTema.ForeColor = System.Drawing.SystemColors.Control;
-            this.lblTema.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.lblTema.Location = new System.Drawing.Point(648, 122);
-            this.lblTema.Name = "lblTema";
-            this.lblTema.Size = new System.Drawing.Size(271, 40);
-            this.lblTema.TabIndex = 12;
-            this.lblTema.Text = "Activar modo oscuro ";
-            this.lblTema.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
-            // chkModoOscuro
-            // 
-            this.chkModoOscuro.AutoSize = true;
-            this.chkModoOscuro.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.chkModoOscuro.Font = new System.Drawing.Font("Segoe UI", 26.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.chkModoOscuro.Location = new System.Drawing.Point(627, 139);
-            this.chkModoOscuro.Name = "chkModoOscuro";
-            this.chkModoOscuro.Size = new System.Drawing.Size(15, 14);
-            this.chkModoOscuro.TabIndex = 13;
-            this.chkModoOscuro.UseVisualStyleBackColor = true;
-            this.chkModoOscuro.CheckedChanged += new System.EventHandler(this.chkModoOscuro_CheckedChanged);
+            this.btnCambiarTema.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnCambiarTema.Font = new System.Drawing.Font("Segoe UI", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnCambiarTema.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnCambiarTema.Location = new System.Drawing.Point(623, 124);
+            this.btnCambiarTema.Name = "btnCambiarTema";
+            this.btnCambiarTema.Size = new System.Drawing.Size(306, 63);
+            this.btnCambiarTema.TabIndex = 14;
+            this.btnCambiarTema.Text = "PONER MODO OSCURO";
+            this.btnCambiarTema.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
+            this.btnCambiarTema.UseVisualStyleBackColor = true;
+            this.btnCambiarTema.Click += new System.EventHandler(this.btnCambiarTema_Click);
             // 
             // label10
             // 
@@ -369,8 +354,7 @@ namespace Diseño
         private System.Windows.Forms.Label label10;
         private System.Windows.Forms.Label label7;
         private System.Windows.Forms.Label label8;
-        private System.Windows.Forms.CheckBox chkModoOscuro;
-        private System.Windows.Forms.Label lblTema;
         private System.Windows.Forms.Label label12;
+        private System.Windows.Forms.Button btnCambiarTema;
     }
 }

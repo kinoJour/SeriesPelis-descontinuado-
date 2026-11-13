@@ -37,6 +37,16 @@ namespace Diseño
         }
         public FormInicio()
         {
+            try
+            {
+                Properties.Settings.Default.Upgrade();
+            }
+            catch (Exception)
+            {
+                // Si falla por un cambio de ruta, resetea los valores de fábrica de forma segura
+                Properties.Settings.Default.Reset();
+            }
+
             InitializeComponent();
         }
         
@@ -236,6 +246,13 @@ namespace Diseño
                 // Tomamos el primer control de la lista (que es tu pantalla activa) y lo pintamos
                 Control pantallaActiva = P_Principal.Controls[0];
                 AplicarTemaRecurse(pantallaActiva, oscuro);
+
+                // ⚡ NUEVO: Si la pantalla activa tiene un método para actualizar íconos, lo ejecutamos
+                // Para esto, evaluamos de qué pantalla se trata
+                if (pantallaActiva is UC_Configuracion config)
+                {
+                    config.ActualizarIconosConfiguracion();
+                }
             }
 
             // 2. ⚡ ACTUALIZACIÓN DE ÍCONOS EN TIEMPO REAL:

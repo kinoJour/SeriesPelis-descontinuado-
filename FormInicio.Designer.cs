@@ -184,11 +184,13 @@ namespace Diseño
             this.btnSeries.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnSeries.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnSeries.ForeColor = System.Drawing.Color.Coral;
+            this.btnSeries.Image = global::Diseño.Properties.Resources.tv;
             this.btnSeries.Location = new System.Drawing.Point(39, 190);
             this.btnSeries.Name = "btnSeries";
             this.btnSeries.Size = new System.Drawing.Size(196, 51);
             this.btnSeries.TabIndex = 1;
             this.btnSeries.Text = "SERIES";
+            this.btnSeries.TextImageRelation = System.Windows.Forms.TextImageRelation.TextBeforeImage;
             this.btnSeries.UseVisualStyleBackColor = false;
             this.btnSeries.Click += new System.EventHandler(this.BtnSeries_Click);
             // 
@@ -210,11 +212,13 @@ namespace Diseño
             this.btnPeliculas.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnPeliculas.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnPeliculas.ForeColor = System.Drawing.Color.Coral;
+            this.btnPeliculas.Image = global::Diseño.Properties.Resources.film;
             this.btnPeliculas.Location = new System.Drawing.Point(39, 101);
             this.btnPeliculas.Name = "btnPeliculas";
             this.btnPeliculas.Size = new System.Drawing.Size(196, 51);
             this.btnPeliculas.TabIndex = 0;
             this.btnPeliculas.Text = "PELICULAS";
+            this.btnPeliculas.TextImageRelation = System.Windows.Forms.TextImageRelation.TextBeforeImage;
             this.btnPeliculas.UseVisualStyleBackColor = false;
             this.btnPeliculas.Click += new System.EventHandler(this.BtnPeliculas_Click);
             // 

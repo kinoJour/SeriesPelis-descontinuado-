@@ -48,15 +48,16 @@ namespace Diseño
                 picVistaPrevia.Image = null; // Si borran el texto, se limpia la vista previa
             }
         }
-
-        private void textBox3_TextChanged(object sender, EventArgs e)
+        public void ActualizarIconosConfiguracion()
         {
-
-        }
-
-        private void textBox4_TextChanged(object sender, EventArgs e)
-        {
-
+            // Buscamos el formulario principal y le pedimos que le ponga los íconos a nuestros botones locales
+            if (this.ParentForm is FormInicio formPrincipal)
+            {
+                // Al estar ACÁ ADENTRO, btnLimpiarCache es perfectamente accesible
+                formPrincipal.AsignarIconoDinamico(btnAutoCompletar, "ico_buscar");
+                formPrincipal.AsignarIconoDinamico(btnGuardar, "ico_guardar");
+                formPrincipal.AsignarIconoDinamico(btnCancelar, "ico_cancelar");
+            }
         }
 
         private void btnCancelar_Click(object sender, EventArgs e)
@@ -227,14 +228,14 @@ namespace Diseño
             {
                 formPrincipal.ActualizarTemaVisualGlobal();
             }
+            // Forzamos la carga de íconos locales al abrir
+            ActualizarIconosConfiguracion();
         }
         private void lblLinkIMDB_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
         {
             Process.Start(new ProcessStartInfo("https://www.themoviedb.org/") { UseShellExecute = true });
         }
         
-
-
         private async void btnAutoCompletar_Click(object sender, EventArgs e)
         {
             string url = txtUrl.Text.Trim();

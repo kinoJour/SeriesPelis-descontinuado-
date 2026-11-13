@@ -80,7 +80,7 @@ namespace Diseño
             this.P_Contenido.Controls.Add(this.txtSinopsis);
             this.P_Contenido.Location = new System.Drawing.Point(0, 1011);
             this.P_Contenido.Name = "P_Contenido";
-            this.P_Contenido.Size = new System.Drawing.Size(1878, 768);
+            this.P_Contenido.Size = new System.Drawing.Size(1866, 768);
             this.P_Contenido.TabIndex = 0;
             // 
             // lblTodosGeneros
@@ -125,6 +125,7 @@ namespace Diseño
             this.btnEliminar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnEliminar.Font = new System.Drawing.Font("Segoe UI", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnEliminar.ForeColor = System.Drawing.Color.DarkSlateBlue;
+            this.btnEliminar.Image = global::Diseño.Properties.Resources.ico_borrar_blanco;
             this.btnEliminar.Location = new System.Drawing.Point(961, 683);
             this.btnEliminar.Name = "btnEliminar";
             this.btnEliminar.Size = new System.Drawing.Size(213, 59);
@@ -142,6 +143,7 @@ namespace Diseño
             this.btnModificar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnModificar.Font = new System.Drawing.Font("Segoe UI", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnModificar.ForeColor = System.Drawing.Color.DarkSlateBlue;
+            this.btnModificar.Image = global::Diseño.Properties.Resources.ico_editar_blanco;
             this.btnModificar.Location = new System.Drawing.Point(718, 683);
             this.btnModificar.Name = "btnModificar";
             this.btnModificar.Size = new System.Drawing.Size(213, 59);
@@ -159,6 +161,7 @@ namespace Diseño
             this.btnVerTrailer.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnVerTrailer.Font = new System.Drawing.Font("Segoe UI", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnVerTrailer.ForeColor = System.Drawing.Color.Maroon;
+            this.btnVerTrailer.Image = global::Diseño.Properties.Resources.ico_play_blanco;
             this.btnVerTrailer.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnVerTrailer.Location = new System.Drawing.Point(819, 506);
             this.btnVerTrailer.Name = "btnVerTrailer";

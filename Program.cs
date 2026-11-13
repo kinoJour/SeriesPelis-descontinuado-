@@ -16,6 +16,7 @@ namespace Diseño
             // Cargamos el token desde config.json antes de abrir cualquier ventana
             API.AppConfig.Cargar();
             Application.Run(new FormInicio());
+
         }
     }
 }

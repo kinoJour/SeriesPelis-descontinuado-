@@ -73,9 +73,13 @@ namespace Diseño
             {
                 formPrincipal.ActualizarTemaVisualGlobal();
             }
+            // 1. Invertimos el booleano guardado directamente (si era true pasa a false y viceversa)
+            bool nuevoEstadoOscuro = !Properties.Settings.Default.ModoOscuro;
+            // 2. Cambiamos el texto del botón para que el usuario sepa qué pasará al tocarlo
+            btnCambiarTema.Text = nuevoEstadoOscuro ? "PONER MODO CLARO" : "PONER MODO OSCURO";
 
-            // Seteamos el CheckBox según la preferencia guardada de la app
-            chkModoOscuro.Checked = Properties.Settings.Default.ModoOscuro;
+            // Forzamos la carga de íconos locales al abrir
+            ActualizarIconosConfiguracion();
         }
         public class GestorRespaldo
         {
@@ -145,6 +149,19 @@ namespace Diseño
             }
         }
 
+        public void ActualizarIconosConfiguracion()
+        {
+            // Buscamos el formulario principal y le pedimos que le ponga los íconos a nuestros botones locales
+            if (this.ParentForm is FormInicio formPrincipal)
+            {
+                // Al estar ACÁ ADENTRO, btnLimpiarCache es perfectamente accesible
+                formPrincipal.AsignarIconoDinamico(btnLimpiarCache, "ico_clean");
+                formPrincipal.AsignarIconoDinamico(btnExportarBD, "ico_exportar");
+                formPrincipal.AsignarIconoDinamico(btnImportarBD, "ico_importar");
+                formPrincipal.AsignarIconoDinamico(btnCambiarTema, "ico_tema");
+            }
+        }
+
         private void btnExportarBD_Click(object sender, EventArgs e)
         {
             GestorRespaldo.ExportarBiblioteca();
@@ -160,13 +177,23 @@ namespace Diseño
             
         }
 
-        private void chkModoOscuro_CheckedChanged(object sender, EventArgs e)
+        private void button1_Click(object sender, EventArgs e)
         {
-            // 1. Guardamos la nueva preferencia del usuario en la memoria persistente
-            Properties.Settings.Default.ModoOscuro = chkModoOscuro.Checked;
+
+        }
+
+        private void btnCambiarTema_Click(object sender, EventArgs e)
+        {
+            // 1. Invertimos el booleano guardado directamente (si era true pasa a false y viceversa)
+            bool nuevoEstadoOscuro = !Properties.Settings.Default.ModoOscuro;
+
+            Properties.Settings.Default.ModoOscuro = nuevoEstadoOscuro;
             Properties.Settings.Default.Save();
 
-            // 2. Le avisamos al Form principal que ejecute el cambio de colores general al instante
+            // 2. Cambiamos el texto del botón para que el usuario sepa qué pasará al tocarlo
+            btnCambiarTema.Text = nuevoEstadoOscuro ? "PONER MODO CLARO" : "PONER MODO OSCURO";
+
+            // 3. Llamamos a la actualización global (que ahora SÍ le pondrá la imagen porque es un Button)
             if (this.ParentForm is FormInicio formPrincipal)
             {
                 formPrincipal.ActualizarTemaVisualGlobal();
