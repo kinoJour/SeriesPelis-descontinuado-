@@ -30,6 +30,7 @@ namespace Diseño
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormDetalle));
             this.P_Scroll = new Diseño.PanelSuave();
             this.P_Contenido = new Diseño.PanelSuave();
             this.lblTodosGeneros = new System.Windows.Forms.Label();
@@ -80,7 +81,7 @@ namespace Diseño
             this.P_Contenido.Controls.Add(this.txtSinopsis);
             this.P_Contenido.Location = new System.Drawing.Point(0, 1011);
             this.P_Contenido.Name = "P_Contenido";
-            this.P_Contenido.Size = new System.Drawing.Size(1866, 768);
+            this.P_Contenido.Size = new System.Drawing.Size(1854, 768);
             this.P_Contenido.TabIndex = 0;
             // 
             // lblTodosGeneros
@@ -320,6 +321,7 @@ namespace Diseño
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(5)))), ((int)(((byte)(3)))), ((int)(((byte)(10)))));
             this.ClientSize = new System.Drawing.Size(1914, 1000);
             this.Controls.Add(this.P_Scroll);
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "FormDetalle";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             this.Text = "FormDetalle";
