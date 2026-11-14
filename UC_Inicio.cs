@@ -120,10 +120,5 @@ namespace Diseño
             }
             CargarCarruseles(); // Recargamos con la búsqueda
         }
-
-        private void flpAnime_Paint(object sender, PaintEventArgs e)
-        {
-
-        }
     }
 }

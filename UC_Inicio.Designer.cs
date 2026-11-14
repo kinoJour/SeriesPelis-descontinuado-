@@ -33,41 +33,41 @@ namespace Diseño
             this.backgroundWorker1 = new System.ComponentModel.BackgroundWorker();
             this.label1 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
-            this.flpAnime = new System.Windows.Forms.FlowLayoutPanel();
-            this.flpLiveAction = new System.Windows.Forms.FlowLayoutPanel();
-            this.flpFavoritos = new System.Windows.Forms.FlowLayoutPanel();
+            this.flpFavoritos = new Diseño.FlowLayoutPanelSuave();
+            this.flpLiveAction = new Diseño.FlowLayoutPanelSuave();
+            this.flpAnime = new Diseño.FlowLayoutPanelSuave();
             this.SuspendLayout();
             // 
             // P_Anime
             // 
             this.P_Anime.AutoSize = true;
-            this.P_Anime.Font = new System.Drawing.Font("Rubik", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.P_Anime.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.P_Anime.ForeColor = System.Drawing.Color.White;
             this.P_Anime.Location = new System.Drawing.Point(-5, 0);
             this.P_Anime.Name = "P_Anime";
-            this.P_Anime.Size = new System.Drawing.Size(72, 23);
+            this.P_Anime.Size = new System.Drawing.Size(75, 24);
             this.P_Anime.TabIndex = 9;
             this.P_Anime.Text = "ANIME";
             // 
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Rubik", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.ForeColor = System.Drawing.Color.White;
             this.label1.Location = new System.Drawing.Point(-5, 287);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(129, 23);
+            this.label1.Size = new System.Drawing.Size(137, 24);
             this.label1.TabIndex = 11;
             this.label1.Text = "LIVE ACTION";
             // 
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Font = new System.Drawing.Font("Rubik", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label2.ForeColor = System.Drawing.Color.White;
             this.label2.Location = new System.Drawing.Point(-5, 577);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(119, 23);
+            this.label2.Size = new System.Drawing.Size(128, 24);
             this.label2.TabIndex = 13;
             this.label2.Text = "FAVORITOS";
             // 
@@ -79,7 +79,6 @@ namespace Diseño
             this.flpAnime.Size = new System.Drawing.Size(1600, 263);
             this.flpAnime.TabIndex = 0;
             this.flpAnime.WrapContents = false;
-            this.flpAnime.Paint += new System.Windows.Forms.PaintEventHandler(this.flpAnime_Paint);
             // 
             // flpLiveAction
             // 
@@ -123,8 +122,8 @@ namespace Diseño
         private System.ComponentModel.BackgroundWorker backgroundWorker1;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.FlowLayoutPanel flpAnime;
-        private System.Windows.Forms.FlowLayoutPanel flpLiveAction;
-        private System.Windows.Forms.FlowLayoutPanel flpFavoritos;
+        private Diseño.FlowLayoutPanelSuave flpFavoritos;
+        private Diseño.FlowLayoutPanelSuave flpLiveAction;
+        private Diseño.FlowLayoutPanelSuave flpAnime;
     }
 }

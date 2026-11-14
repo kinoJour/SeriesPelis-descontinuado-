@@ -1,5 +1,5 @@
 ﻿using System;
-using System.Diagnostics; // Para el tráiler de YouTube
+using System.Diagnostics;
 using System.Drawing;
 using System.IO;
 using System.Net.Http;
@@ -32,7 +32,7 @@ namespace Diseño
         {
             // Cambia el título de la barra superior de la ventana flotante
             Text = $"{contenidoActual.Titulo} ({contenidoActual.Anio})";
-            // 1. Cargamos los textos
+            // 1. Carga los textos
             lblTitulo.BackColor = Color.FromArgb(150, 25, 15, 45);
             lblTitulo.Text = contenidoActual.Titulo;
 
