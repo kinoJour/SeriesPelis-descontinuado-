@@ -96,6 +96,9 @@
   <PropertyGroup>
     <ApplicationIcon>Resources\icono2.ico</ApplicationIcon>
   </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
   <ItemGroup>
     <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
       <HintPath>packages\Newtonsoft.Json.13.0.4\lib\net45\Newtonsoft.Json.dll</HintPath>
@@ -146,6 +149,8 @@
       <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
     <Compile Include="ServicioImagenes.cs" />
+    <Compile Include="Servicios\ConfiguracionPantalla.cs" />
+    <Compile Include="Servicios\GestorEscalado.cs" />
     <Compile Include="UC_AgregarContenido.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -193,6 +198,8 @@
     <EmbeddedResource Include="UC_Inicio.resx">
       <DependentUpon>UC_Inicio.cs</DependentUpon>
     </EmbeddedResource>
+    <None Include="App.config" />
+    <None Include="app.manifest" />
     <None Include="packages.config" />
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
@@ -323,6 +330,22 @@
       <Install>false</Install>
     </BootstrapperPackage>
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\corazon_verdadero.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\corazon_falso.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ICONO.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\INCOCAPOC.png" />
+  </ItemGroup>
+  <ItemGroup />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
     <PropertyGroup>

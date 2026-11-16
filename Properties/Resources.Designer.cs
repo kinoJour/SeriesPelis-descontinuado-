@@ -63,6 +63,26 @@ namespace Diseño.Properties {
         /// <summary>
         ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap corazon_falso {
+            get {
+                object obj = ResourceManager.GetObject("corazon_falso", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap corazon_verdadero {
+            get {
+                object obj = ResourceManager.GetObject("corazon_verdadero", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap film {
             get {
                 object obj = ResourceManager.GetObject("film", resourceCulture);
@@ -307,6 +327,16 @@ namespace Diseño.Properties {
             get {
                 object obj = ResourceManager.GetObject("icono2", resourceCulture);
                 return ((System.Drawing.Icon)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap INCOCAPOC {
+            get {
+                object obj = ResourceManager.GetObject("INCOCAPOC", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
             }
         }
         

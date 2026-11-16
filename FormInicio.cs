@@ -4,6 +4,7 @@ using System.Drawing;
 using System.Reflection;
 using System.Resources;
 using System.Windows.Forms;
+using Diseño.Servicios;
 
 namespace Diseño
 {
@@ -48,8 +49,31 @@ namespace Diseño
             }
 
             InitializeComponent();
+
+            ProbarDeteccionPantalla();
         }
-        
+
+        private void ProbarDeteccionPantalla()
+        {
+            GestorEscalado gestor = new GestorEscalado();
+
+            Rectangle area = gestor.ObtenerAreaDisponible(this);
+
+            float dpi = gestor.ObtenerDpi(this);
+
+            float escala = gestor.CalcularEscala(
+                this,
+                new Size(1924, 1001)
+            );
+
+            MessageBox.Show(
+                "Área disponible: " + area.Width + " x " + area.Height +
+                "\nDPI: " + dpi +
+                "\nEscala calculada: " + (escala * 100).ToString("0") + "%",
+                "Diagnóstico de pantalla"
+            );
+        }
+
         // Método genérico para cambiar el contenido del panel principal
         public void CambiarPantalla(UserControl pantallaNueva)
         {
@@ -297,6 +321,16 @@ namespace Diseño
                 // Si el ícono no existe o está mal tipeado, no rompe la app, simplemente lo ignora
                 boton.Image = null;
             }
+        }
+
+        private void label3_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void tlpPrincipal_Paint(object sender, PaintEventArgs e)
+        {
+
         }
     }
 }

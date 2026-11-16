@@ -65,7 +65,9 @@ namespace Diseño
                 );
             }
 
-            btnFavorito.Text = contenidoActual.EsFavorito ? "❤️" : "🤍";
+            btnFavorito.Image = contenidoActual.EsFavorito
+                ? Properties.Resources.corazon_verdadero
+                : Properties.Resources.corazon_falso;
         }
 
         private static readonly string CarpetaCache = Path.Combine(
@@ -267,7 +269,6 @@ namespace Diseño
 
             // 2. Forzamos al scroll a subir (usando la ruta completa de System.Drawing)
             P_Scroll.AutoScrollPosition = new Point(0, 0);
-
         }
 
         private void BtnFavorito_Click(object sender, EventArgs e)
@@ -277,8 +278,11 @@ namespace Diseño
                 // 1. Invertimos el estado en memoria (si era true pasa a false, y viceversa)
                 contenidoActual.EsFavorito = !contenidoActual.EsFavorito;
 
+                btnFavorito.Image = contenidoActual.EsFavorito
+                ? Properties.Resources.corazon_verdadero
+                : Properties.Resources.corazon_falso;
                 // 2. Cambiamos el texto o ícono visual
-                btnFavorito.Text = contenidoActual.EsFavorito ? "❤️" : "🤍";
+                //btnFavorito.Text = contenidoActual.EsFavorito ? "❤️" : "🤍";
 
                 // 3. Ejecutamos un método rápido en la base de datos para guardar el cambio
                 // (Ahorita lo creamos si querés, es un UPDATE súper simple en SQLite)

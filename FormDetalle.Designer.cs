@@ -81,7 +81,7 @@ namespace Diseño
             this.P_Contenido.Controls.Add(this.txtSinopsis);
             this.P_Contenido.Location = new System.Drawing.Point(0, 1011);
             this.P_Contenido.Name = "P_Contenido";
-            this.P_Contenido.Size = new System.Drawing.Size(1854, 768);
+            this.P_Contenido.Size = new System.Drawing.Size(1818, 768);
             this.P_Contenido.TabIndex = 0;
             // 
             // lblTodosGeneros
@@ -303,12 +303,13 @@ namespace Diseño
             // 
             this.btnFavorito.BackColor = System.Drawing.Color.Transparent;
             this.btnFavorito.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnFavorito.FlatAppearance.BorderSize = 0;
             this.btnFavorito.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnFavorito.Font = new System.Drawing.Font("Microsoft Sans Serif", 27.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnFavorito.ForeColor = System.Drawing.Color.Maroon;
             this.btnFavorito.Location = new System.Drawing.Point(425, 241);
             this.btnFavorito.Name = "btnFavorito";
-            this.btnFavorito.Size = new System.Drawing.Size(60, 61);
+            this.btnFavorito.Size = new System.Drawing.Size(48, 48);
             this.btnFavorito.TabIndex = 10;
             this.btnFavorito.UseVisualStyleBackColor = false;
             this.btnFavorito.Click += new System.EventHandler(this.BtnFavorito_Click);

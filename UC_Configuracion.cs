@@ -172,17 +172,7 @@ namespace Diseño
             GestorRespaldo.ImportarBiblioteca();
         }
 
-        private void btnAplicarTema_Click(object sender, EventArgs e)
-        {
-            
-        }
-
-        private void button1_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void btnCambiarTema_Click(object sender, EventArgs e)
+        private void btnCambiarTema_Click_1(object sender, EventArgs e)
         {
             // 1. Invertimos el booleano guardado directamente (si era true pasa a false y viceversa)
             bool nuevoEstadoOscuro = !Properties.Settings.Default.ModoOscuro;

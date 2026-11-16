@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.Windows.Forms;
 using Entidades;
+using Diseño.Servicios;
 
 namespace Diseño
 {
